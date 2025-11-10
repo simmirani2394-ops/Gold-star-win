@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<widget id="com.goldstar.win" version="1.0.0" xmlns="http://www.w3.org/ns/widgets" xmlns:cdv="http://cordova.apache.org/ns/1.0">
+  <name>Gold Star Win</name>
+  <description>Demo Coins Colour Prediction Game - Gold Star Win</description>
+  <author email="support@example.com" href="#">ChatGPT Builder</author>
+  <content src="www/index.html" />
+  <preference name="Fullscreen" value="true" />
+  <platform name="android">
+    <allow-intent href="market:*" />
+  </platform>
+</widget>
